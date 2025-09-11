@@ -4,7 +4,7 @@
 Arnoldo Fernando Chue Sánchez: arnoldwork20@gmail.com
 
 ## Project Overview
-This research project presents a comprehensive data lake for the UNAM Network of Atmospheric Observatories (RUOA). Through courses such as descriptive and inferential statistics, multivariate analysis, data mining, and digital repositories, and in close collaboration with the International Laboratory of Environmental Electronic Devices (LAIDEA), most of the work has focused on meteorological and air quality data from Morelia, Michoacán. However, the pipelines, visualizations, and machine learning models developed are robust enough to scale to larger datasets. This project has uncovered meaningful patterns, validated key observations, and applied statistical and machine learning techniques to advance atmospheric sciences research.
+This research project presents a comprehensive data lake for the UNAM Network of Atmospheric Observatories (RUOA). Through courses such as descriptive and inferential statistics, multivariate analysis, data mining, and digital repositories, and in close collaboration with the International Laboratory of Environmental Electronic Devices (LAIDEA) and the University of Bremen, Germany, the project leverages historical minute-by-minute meteorological and air quality data collected over the past 10 years from five Mexican cities. The developed pipelines, visualizations, and machine learning models are designed to be robust and scalable, enabling advanced analysis across large datasets. This work has uncovered meaningful patterns, validated key observations, and applied statistical and machine learning techniques to advance atmospheric sciences research.
 
 ## Key Activities
 1. Automatic Data Extraction 
